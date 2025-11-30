@@ -1,0 +1,44 @@
+/* ===================== */
+/*  Tailwind v4 setup    */
+/* ===================== */
+
+/* استيراد Tailwind */
+@import "tailwindcss";
+
+/* استيراد الخط */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* ===================== */
+/*  Theme (الألوان)      */
+/* ===================== */
+/* هنا نعرّف الألوان المخصّصة لتايلويند v4
+   بحيث نقدر نستخدم bg-bg, bg-primary, bg-secondary, bg-accent
+*/
+
+@theme {
+  --color-bg: #050505;
+  --color-primary: #7000ff;
+  --color-secondary: #00c3ff;
+  --color-accent: #ff0080;
+}
+
+/* ===================== */
+/*  Base styles          */
+/* ===================== */
+
+@layer base {
+  body {
+    @apply bg-bg text-white;
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+/* ===================== */
+/*  Custom utilities     */
+/* ===================== */
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
